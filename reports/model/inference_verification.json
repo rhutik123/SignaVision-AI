@@ -1,0 +1,332 @@
+{
+  "model_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\models\\saved\\traffic_sign_cnn.keras",
+  "images_tested": 12,
+  "all_checks_passed": true,
+  "correct_in_sample": 12,
+  "samples": [
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00000.ppm",
+      "true_class_id": 16,
+      "true_class_name": "Vehicles over 3.5 metric tons prohibited",
+      "predicted_class_id": 16,
+      "predicted_class_name": "Vehicles over 3.5 metric tons prohibited",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 16,
+          "class_name": "Vehicles over 3.5 metric tons prohibited",
+          "confidence": 0.999992
+        },
+        {
+          "class_id": 7,
+          "class_name": "Speed limit (100km/h)",
+          "confidence": 6e-06
+        },
+        {
+          "class_id": 30,
+          "class_name": "Beware of ice/snow",
+          "confidence": 1e-06
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00001.ppm",
+      "true_class_id": 1,
+      "true_class_name": "Speed limit (30km/h)",
+      "predicted_class_id": 1,
+      "predicted_class_name": "Speed limit (30km/h)",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 1,
+          "class_name": "Speed limit (30km/h)",
+          "confidence": 1.0
+        },
+        {
+          "class_id": 30,
+          "class_name": "Beware of ice/snow",
+          "confidence": 0.0
+        },
+        {
+          "class_id": 29,
+          "class_name": "Bicycles crossing",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00002.ppm",
+      "true_class_id": 38,
+      "true_class_name": "Keep right",
+      "predicted_class_id": 38,
+      "predicted_class_name": "Keep right",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 38,
+          "class_name": "Keep right",
+          "confidence": 0.999865
+        },
+        {
+          "class_id": 5,
+          "class_name": "Speed limit (80km/h)",
+          "confidence": 9.1e-05
+        },
+        {
+          "class_id": 15,
+          "class_name": "No vehicles",
+          "confidence": 9e-06
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00003.ppm",
+      "true_class_id": 33,
+      "true_class_name": "Turn right ahead",
+      "predicted_class_id": 33,
+      "predicted_class_name": "Turn right ahead",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 33,
+          "class_name": "Turn right ahead",
+          "confidence": 0.999982
+        },
+        {
+          "class_id": 2,
+          "class_name": "Speed limit (50km/h)",
+          "confidence": 1e-05
+        },
+        {
+          "class_id": 10,
+          "class_name": "No passing for vehicles over 3.5 metric tons",
+          "confidence": 3e-06
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00004.ppm",
+      "true_class_id": 11,
+      "true_class_name": "Right-of-way at the next intersection",
+      "predicted_class_id": 11,
+      "predicted_class_name": "Right-of-way at the next intersection",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 11,
+          "class_name": "Right-of-way at the next intersection",
+          "confidence": 0.998518
+        },
+        {
+          "class_id": 30,
+          "class_name": "Beware of ice/snow",
+          "confidence": 0.001283
+        },
+        {
+          "class_id": 27,
+          "class_name": "Pedestrians",
+          "confidence": 0.000197
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00005.ppm",
+      "true_class_id": 38,
+      "true_class_name": "Keep right",
+      "predicted_class_id": 38,
+      "predicted_class_name": "Keep right",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 38,
+          "class_name": "Keep right",
+          "confidence": 0.999744
+        },
+        {
+          "class_id": 5,
+          "class_name": "Speed limit (80km/h)",
+          "confidence": 0.000131
+        },
+        {
+          "class_id": 2,
+          "class_name": "Speed limit (50km/h)",
+          "confidence": 6.2e-05
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00006.ppm",
+      "true_class_id": 18,
+      "true_class_name": "General caution",
+      "predicted_class_id": 18,
+      "predicted_class_name": "General caution",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 18,
+          "class_name": "General caution",
+          "confidence": 1.0
+        },
+        {
+          "class_id": 26,
+          "class_name": "Traffic signals",
+          "confidence": 0.0
+        },
+        {
+          "class_id": 27,
+          "class_name": "Pedestrians",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00007.ppm",
+      "true_class_id": 12,
+      "true_class_name": "Priority road",
+      "predicted_class_id": 12,
+      "predicted_class_name": "Priority road",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 12,
+          "class_name": "Priority road",
+          "confidence": 1.0
+        },
+        {
+          "class_id": 40,
+          "class_name": "Roundabout mandatory",
+          "confidence": 0.0
+        },
+        {
+          "class_id": 1,
+          "class_name": "Speed limit (30km/h)",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00008.ppm",
+      "true_class_id": 25,
+      "true_class_name": "Road work",
+      "predicted_class_id": 25,
+      "predicted_class_name": "Road work",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 25,
+          "class_name": "Road work",
+          "confidence": 1.0
+        },
+        {
+          "class_id": 14,
+          "class_name": "Stop",
+          "confidence": 0.0
+        },
+        {
+          "class_id": 3,
+          "class_name": "Speed limit (60km/h)",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00009.ppm",
+      "true_class_id": 35,
+      "true_class_name": "Ahead only",
+      "predicted_class_id": 35,
+      "predicted_class_name": "Ahead only",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 35,
+          "class_name": "Ahead only",
+          "confidence": 0.999994
+        },
+        {
+          "class_id": 24,
+          "class_name": "Road narrows on the right",
+          "confidence": 3e-06
+        },
+        {
+          "class_id": 4,
+          "class_name": "Speed limit (70km/h)",
+          "confidence": 1e-06
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00010.ppm",
+      "true_class_id": 12,
+      "true_class_name": "Priority road",
+      "predicted_class_id": 12,
+      "predicted_class_name": "Priority road",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 12,
+          "class_name": "Priority road",
+          "confidence": 0.99863
+        },
+        {
+          "class_id": 40,
+          "class_name": "Roundabout mandatory",
+          "confidence": 0.001164
+        },
+        {
+          "class_id": 42,
+          "class_name": "End of no passing by vehicles over 3.5 metric tons",
+          "confidence": 0.000125
+        }
+      ]
+    },
+    {
+      "image_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\data\\raw\\GTSRB\\GTSRB\\Final_Test\\Images\\00011.ppm",
+      "true_class_id": 7,
+      "true_class_name": "Speed limit (100km/h)",
+      "predicted_class_id": 7,
+      "predicted_class_name": "Speed limit (100km/h)",
+      "correct": true,
+      "probability_sum": 1.0,
+      "consistent_repeat": true,
+      "top_3": [
+        {
+          "class_id": 7,
+          "class_name": "Speed limit (100km/h)",
+          "confidence": 0.999402
+        },
+        {
+          "class_id": 16,
+          "class_name": "Vehicles over 3.5 metric tons prohibited",
+          "confidence": 0.000473
+        },
+        {
+          "class_id": 30,
+          "class_name": "Beware of ice/snow",
+          "confidence": 8.4e-05
+        }
+      ]
+    }
+  ]
+}

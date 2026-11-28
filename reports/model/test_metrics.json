@@ -1,0 +1,12 @@
+{
+  "evaluation_scope": "official_gtsrb_test_set",
+  "num_test_samples": 12630,
+  "accuracy": 0.96445,
+  "top_3_accuracy": 0.990103,
+  "macro_precision": 0.938671,
+  "macro_recall": 0.948162,
+  "macro_f1": 0.936332,
+  "weighted_precision": 0.969522,
+  "weighted_recall": 0.96445,
+  "weighted_f1": 0.963812
+}

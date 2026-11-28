@@ -1,0 +1,44 @@
+ClassId,class_name,train_count,test_count,total_count
+0,Speed limit (20km/h),210,60,270
+1,Speed limit (30km/h),2220,720,2940
+2,Speed limit (50km/h),2250,750,3000
+3,Speed limit (60km/h),1410,450,1860
+4,Speed limit (70km/h),1980,660,2640
+5,Speed limit (80km/h),1860,630,2490
+6,End of speed limit (80km/h),420,150,570
+7,Speed limit (100km/h),1440,450,1890
+8,Speed limit (120km/h),1410,450,1860
+9,No passing,1470,480,1950
+10,No passing for vehicles over 3.5 metric tons,2010,660,2670
+11,Right-of-way at the next intersection,1320,420,1740
+12,Priority road,2100,690,2790
+13,Yield,2160,720,2880
+14,Stop,780,270,1050
+15,No vehicles,630,210,840
+16,Vehicles over 3.5 metric tons prohibited,420,150,570
+17,No entry,1110,360,1470
+18,General caution,1200,390,1590
+19,Dangerous curve to the left,210,60,270
+20,Dangerous curve to the right,360,90,450
+21,Double curve,330,90,420
+22,Bumpy road,390,120,510
+23,Slippery road,510,150,660
+24,Road narrows on the right,270,90,360
+25,Road work,1500,480,1980
+26,Traffic signals,600,180,780
+27,Pedestrians,240,60,300
+28,Children crossing,540,150,690
+29,Bicycles crossing,270,90,360
+30,Beware of ice/snow,450,150,600
+31,Wild animals crossing,780,270,1050
+32,End of all speed and passing limits,240,60,300
+33,Turn right ahead,689,210,899
+34,Turn left ahead,420,120,540
+35,Ahead only,1200,390,1590
+36,Go straight or right,390,120,510
+37,Go straight or left,210,60,270
+38,Keep right,2070,690,2760
+39,Keep left,300,90,390
+40,Roundabout mandatory,360,90,450
+41,End of no passing,240,60,300
+42,End of no passing by vehicles over 3.5 metric tons,240,90,330

@@ -1,0 +1,16 @@
+{
+  "method": "StratifiedGroupKFold(n_splits=10, val_folds=3)",
+  "random_seed": 42,
+  "target_validation_fraction": 0.3,
+  "actual_validation_fraction": 0.3007,
+  "train_count": 27419,
+  "validation_count": 11790,
+  "train_classes": 43,
+  "validation_classes": 43,
+  "path_overlap_count": 0,
+  "track_overlap_count": 0,
+  "track_aware": true,
+  "cached_train_count": 27419,
+  "cached_validation_count": 11790,
+  "cached_test_count": 12630
+}

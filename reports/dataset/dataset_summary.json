@@ -1,0 +1,22 @@
+{
+  "training_images": 39209,
+  "test_images": 12630,
+  "total_images": 51839,
+  "num_classes": 43,
+  "class_ids_range": [
+    0,
+    42
+  ],
+  "training_tracks_count": 1307,
+  "min_train_class_count": 210,
+  "max_train_class_count": 2250,
+  "imbalance_ratio": 10.71,
+  "width_range": [
+    25,
+    266
+  ],
+  "height_range": [
+    25,
+    232
+  ]
+}

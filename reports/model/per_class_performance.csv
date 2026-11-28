@@ -1,0 +1,44 @@
+class_id,class_name,precision,recall,f1_score,support
+0,Speed limit (20km/h),0.857143,0.7,0.770642,60
+1,Speed limit (30km/h),0.995763,0.979167,0.987395,720
+2,Speed limit (50km/h),0.998632,0.973333,0.98582,750
+3,Speed limit (60km/h),1.0,0.886667,0.939929,450
+4,Speed limit (70km/h),1.0,0.977273,0.988506,660
+5,Speed limit (80km/h),0.9279,0.939683,0.933754,630
+6,End of speed limit (80km/h),1.0,0.373333,0.543689,150
+7,Speed limit (100km/h),0.883629,0.995556,0.936259,450
+8,Speed limit (120km/h),0.985948,0.935556,0.960091,450
+9,No passing,1.0,0.966667,0.983051,480
+10,No passing for vehicles over 3.5 metric tons,0.998437,0.968182,0.983077,660
+11,Right-of-way at the next intersection,0.966667,0.897619,0.930864,420
+12,Priority road,1.0,0.989855,0.994902,690
+13,Yield,1.0,0.997222,0.998609,720
+14,Stop,0.99631,1.0,0.998152,270
+15,No vehicles,0.995261,1.0,0.997625,210
+16,Vehicles over 3.5 metric tons prohibited,0.955414,1.0,0.977199,150
+17,No entry,1.0,1.0,1.0,360
+18,General caution,0.997389,0.979487,0.988357,390
+19,Dangerous curve to the left,1.0,1.0,1.0,60
+20,Dangerous curve to the right,0.927835,1.0,0.962567,90
+21,Double curve,0.809091,0.988889,0.89,90
+22,Bumpy road,1.0,0.9,0.947368,120
+23,Slippery road,1.0,0.986667,0.993289,150
+24,Road narrows on the right,0.936842,0.988889,0.962162,90
+25,Road work,0.987552,0.991667,0.989605,480
+26,Traffic signals,0.957447,1.0,0.978261,180
+27,Pedestrians,0.704545,0.516667,0.596154,60
+28,Children crossing,0.815217,1.0,0.898204,150
+29,Bicycles crossing,0.978261,1.0,0.989011,90
+30,Beware of ice/snow,0.809249,0.933333,0.866873,150
+31,Wild animals crossing,0.876221,0.996296,0.932409,270
+32,End of all speed and passing limits,0.740741,1.0,0.851064,60
+33,Turn right ahead,0.967742,1.0,0.983607,210
+34,Turn left ahead,1.0,1.0,1.0,120
+35,Ahead only,0.994859,0.992308,0.993582,390
+36,Go straight or right,0.991736,1.0,0.995851,120
+37,Go straight or left,0.983333,0.983333,0.983333,60
+38,Keep right,0.992806,1.0,0.99639,690
+39,Keep left,1.0,0.944444,0.971429,90
+40,Roundabout mandatory,0.801802,0.988889,0.885572,90
+41,End of no passing,0.983607,1.0,0.991736,60
+42,End of no passing by vehicles over 3.5 metric tons,0.545455,1.0,0.705882,90

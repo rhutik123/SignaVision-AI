@@ -1,0 +1,22 @@
+{
+  "training_date_utc": "2026-11-28T10:00:11.056419+00:00",
+  "random_seed": 42,
+  "optimizer": "Adam",
+  "initial_learning_rate": 0.001,
+  "batch_size": 16,
+  "max_epochs": 40,
+  "actual_epochs_completed": 40,
+  "best_epoch": 36,
+  "training_duration_seconds": 5578.58,
+  "best_train_accuracy": 0.9727561473846436,
+  "best_train_loss": 0.06441714614629745,
+  "best_val_accuracy": 0.973452091217041,
+  "best_val_loss": 0.12564775347709656,
+  "parameter_counts": {
+    "total_params": 1170843,
+    "trainable_params": 1169339,
+    "non_trainable_params": 1504
+  },
+  "checkpoint_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\models\\checkpoints\\best_traffic_sign_cnn.keras",
+  "saved_model_path": "C:\\Users\\swast\\.gemini\\antigravity\\scratch\\SignaVision-AI\\models\\saved\\traffic_sign_cnn.keras"
+}

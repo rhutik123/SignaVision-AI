@@ -1,0 +1,22 @@
+# Core Deep Learning (CPU-compatible on native Windows, Python 3.12)
+tensorflow==2.21.0
+
+# Numerical & Data Processing
+numpy>=1.26.0,<3.0.0
+pandas>=2.2.0,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+
+# Image Processing (Headless OpenCV + Pillow)
+opencv-python-headless>=4.10.0,<5.0.0
+pillow>=10.3.0,<13.0.0
+
+# Interactive UI & Visualization
+streamlit>=1.40.0,<2.0.0
+plotly>=5.24.0,<7.0.0
+matplotlib>=3.9.0,<4.0.0
+
+# PDF Reporting
+reportlab>=4.2.0,<5.0.0
+
+# Testing
+pytest>=8.0.0,<10.0.0

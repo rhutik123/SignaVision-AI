@@ -1,0 +1,60 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Datasets and large binary artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.zip
+*.tar.gz
+*.ppm
+
+# Model weights and checkpoints
+models/saved/*
+!models/saved/.gitkeep
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+*.h5
+*.hdf5
+*.keras
+*.weights.h5
+*.pb
+*.onnx
+*.tflite
+
+# Local databases and generated user reports
+*.db
+*.sqlite
+*.sqlite3
+reports/environment/*.txt
+reports/environment/*.json
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# IDE / editor state & secrets
+.vscode/
+.idea/
+.env
+.streamlit/secrets.toml
+node_modules/

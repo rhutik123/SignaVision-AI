@@ -1,0 +1,28 @@
+{
+  "folder_class_mismatch_count": 0,
+  "train": {
+    "split": "train",
+    "annotation_rows": 39209,
+    "missing_count": 0,
+    "missing_files_sample": [],
+    "corrupted_count": 0,
+    "corrupted_files_sample": [],
+    "duplicate_path_count": 0,
+    "formats": {
+      "PPM": 39209
+    }
+  },
+  "test": {
+    "split": "test",
+    "annotation_rows": 12630,
+    "missing_count": 0,
+    "missing_files_sample": [],
+    "corrupted_count": 0,
+    "corrupted_files_sample": [],
+    "duplicate_path_count": 0,
+    "formats": {
+      "PPM": 12630
+    }
+  },
+  "all_classes_present_0_to_42": true
+}
