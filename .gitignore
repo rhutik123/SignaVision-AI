@@ -25,14 +25,19 @@ data/processed/*
 *.tar.gz
 *.ppm
 
-# Model weights and checkpoints
-models/saved/*
-!models/saved/.gitkeep
+# Model checkpoints (excluded) vs. final inference model & metadata (tracked)
 models/checkpoints/*
 !models/checkpoints/.gitkeep
+models/saved/*
+!models/saved/.gitkeep
+!models/saved/traffic_sign_cnn.keras
+!models/saved/model_metadata.json
+!models/saved/class_names.json
+!models/saved/preprocessing_config.json
 *.h5
 *.hdf5
 *.keras
+!models/saved/traffic_sign_cnn.keras
 *.weights.h5
 *.pb
 *.onnx

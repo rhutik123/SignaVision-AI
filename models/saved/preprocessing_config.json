@@ -1,0 +1,13 @@
+{
+  "image_height": 64,
+  "image_width": 64,
+  "image_channels": 3,
+  "color_space": "RGB",
+  "normalization": "divide_by_255_float32",
+  "value_range": [
+    0.0,
+    1.0
+  ],
+  "roi_cropping": false,
+  "last_conv_layer_name": "last_conv"
+}

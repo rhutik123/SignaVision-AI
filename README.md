@@ -56,7 +56,7 @@ SignaVision AI is a modular Python and TensorFlow/Keras application for 43-class
 ## Project Status
 
 - **Current Stage**: **All 5 Stages Complete, Model Trained & Dual-Theme Glassmorphism UI Ready** (`28/28` automated tests passing; `SignaVision_Custom_CNN` trained for 40 epochs on `27,419` images with `97.35%` best validation accuracy and **`96.45%` official GTSRB test accuracy** / **`99.01%` top-3 accuracy** on `12,630` test images).
-- **Saved Model**: `models/saved/traffic_sign_cnn.keras` (`1,170,843` parameters; ignored by Git — run `python scripts/train_model.py` after dataset preparation to reproduce locally).
+- **Saved Model**: `models/saved/traffic_sign_cnn.keras` (`1,170,843` parameters; tracked with `model_metadata.json`, `class_names.json`, and `preprocessing_config.json`). Live recognition, Grad-CAM, Performance Lab, and Robustness Lab work out of the box.
 - **Run Application**:
   ```powershell
   .\.venv\Scripts\streamlit.exe run app.py
