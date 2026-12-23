@@ -38,13 +38,15 @@ def make_image_dataset(
     prefetch_buffer: int = 2,
 ) -> tf.data.Dataset:
     """Build a disk-backed tf.data.Dataset from a processed PNG manifest."""
+    if shuffle:
+        manifest_df = manifest_df.sample(frac=1.0, random_state=seed).reset_index(drop=True)
     paths = manifest_df["processed_path"].astype(str).tolist()
     labels = manifest_df["class_id"].astype(np.int32).tolist()
 
     ds = tf.data.Dataset.from_tensor_slices((paths, labels))
     if shuffle:
         ds = ds.shuffle(
-            buffer_size=min(2048, len(paths)),
+            buffer_size=len(paths),
             seed=seed,
             reshuffle_each_iteration=True,
         )

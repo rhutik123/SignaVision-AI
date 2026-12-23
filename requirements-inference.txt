@@ -1,0 +1,9 @@
+# Minimal pinned dependencies for the SignaVision AI FastAPI inference container
+tensorflow==2.21.0
+numpy>=1.26.0,<3.0.0
+opencv-python-headless>=4.10.0,<5.0.0
+pillow>=10.3.0,<13.0.0
+scipy>=1.14.0,<2.0.0
+fastapi>=0.115.0,<1.0.0
+uvicorn>=0.30.0,<1.0.0
+python-multipart>=0.0.9,<1.0.0

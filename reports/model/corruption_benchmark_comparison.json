@@ -1,0 +1,348 @@
+{
+  "split_name": "official_gtsrb_test_set",
+  "num_samples": 2000,
+  "seed": 42,
+  "baselines": {
+    "custom_cnn": {
+      "top_1_accuracy": 0.9685,
+      "macro_f1": 0.950676
+    },
+    "mobilenetv2": {
+      "top_1_accuracy": 0.4845,
+      "macro_f1": 0.377573
+    }
+  },
+  "results": [
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "clean",
+      "severity": "none",
+      "top_1_accuracy": 0.9685,
+      "macro_f1": 0.950676,
+      "top_1_drop_pp": 0.0,
+      "macro_f1_drop_pp": 0.0,
+      "implementation_note": "Unperturbed baseline"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "clean",
+      "severity": "none",
+      "top_1_accuracy": 0.4845,
+      "macro_f1": 0.377573,
+      "top_1_drop_pp": 0.0,
+      "macro_f1_drop_pp": 0.0,
+      "implementation_note": "Unperturbed baseline"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "blur",
+      "severity": "k=3",
+      "top_1_accuracy": 0.9705,
+      "macro_f1": 0.949441,
+      "top_1_drop_pp": 0.2,
+      "macro_f1_drop_pp": -0.1235,
+      "implementation_note": "cv2.GaussianBlur(k=3, sigmaX=0)"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "blur",
+      "severity": "k=3",
+      "top_1_accuracy": 0.533,
+      "macro_f1": 0.434815,
+      "top_1_drop_pp": 4.85,
+      "macro_f1_drop_pp": 5.7242,
+      "implementation_note": "cv2.GaussianBlur(k=3, sigmaX=0)"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "blur",
+      "severity": "k=5",
+      "top_1_accuracy": 0.9715,
+      "macro_f1": 0.955327,
+      "top_1_drop_pp": 0.3,
+      "macro_f1_drop_pp": 0.4651,
+      "implementation_note": "cv2.GaussianBlur(k=5, sigmaX=0)"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "blur",
+      "severity": "k=5",
+      "top_1_accuracy": 0.514,
+      "macro_f1": 0.416858,
+      "top_1_drop_pp": 2.95,
+      "macro_f1_drop_pp": 3.9285,
+      "implementation_note": "cv2.GaussianBlur(k=5, sigmaX=0)"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "blur",
+      "severity": "k=7",
+      "top_1_accuracy": 0.9635,
+      "macro_f1": 0.943756,
+      "top_1_drop_pp": -0.5,
+      "macro_f1_drop_pp": -0.692,
+      "implementation_note": "cv2.GaussianBlur(k=7, sigmaX=0)"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "blur",
+      "severity": "k=7",
+      "top_1_accuracy": 0.475,
+      "macro_f1": 0.386798,
+      "top_1_drop_pp": -0.95,
+      "macro_f1_drop_pp": 0.9225,
+      "implementation_note": "cv2.GaussianBlur(k=7, sigmaX=0)"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "noise",
+      "severity": "std=5",
+      "top_1_accuracy": 0.96,
+      "macro_f1": 0.935964,
+      "top_1_drop_pp": -0.85,
+      "macro_f1_drop_pp": -1.4712,
+      "implementation_note": "Zero-mean Gaussian noise, fixed seed"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "noise",
+      "severity": "std=5",
+      "top_1_accuracy": 0.3925,
+      "macro_f1": 0.296868,
+      "top_1_drop_pp": -9.2,
+      "macro_f1_drop_pp": -8.0705,
+      "implementation_note": "Zero-mean Gaussian noise, fixed seed"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "noise",
+      "severity": "std=12",
+      "top_1_accuracy": 0.9125,
+      "macro_f1": 0.880178,
+      "top_1_drop_pp": -5.6,
+      "macro_f1_drop_pp": -7.0498,
+      "implementation_note": "Zero-mean Gaussian noise, fixed seed"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "noise",
+      "severity": "std=12",
+      "top_1_accuracy": 0.338,
+      "macro_f1": 0.245293,
+      "top_1_drop_pp": -14.65,
+      "macro_f1_drop_pp": -13.228,
+      "implementation_note": "Zero-mean Gaussian noise, fixed seed"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "noise",
+      "severity": "std=25",
+      "top_1_accuracy": 0.768,
+      "macro_f1": 0.744597,
+      "top_1_drop_pp": -20.05,
+      "macro_f1_drop_pp": -20.6079,
+      "implementation_note": "Zero-mean Gaussian noise, fixed seed"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "noise",
+      "severity": "std=25",
+      "top_1_accuracy": 0.2175,
+      "macro_f1": 0.158343,
+      "top_1_drop_pp": -26.7,
+      "macro_f1_drop_pp": -21.923,
+      "implementation_note": "Zero-mean Gaussian noise, fixed seed"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=-60",
+      "top_1_accuracy": 0.712,
+      "macro_f1": 0.719445,
+      "top_1_drop_pp": -25.65,
+      "macro_f1_drop_pp": -23.1231,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=-60",
+      "top_1_accuracy": 0.3185,
+      "macro_f1": 0.247541,
+      "top_1_drop_pp": -16.6,
+      "macro_f1_drop_pp": -13.0032,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=-30",
+      "top_1_accuracy": 0.8925,
+      "macro_f1": 0.85389,
+      "top_1_drop_pp": -7.6,
+      "macro_f1_drop_pp": -9.6786,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=-30",
+      "top_1_accuracy": 0.4335,
+      "macro_f1": 0.3366,
+      "top_1_drop_pp": -5.1,
+      "macro_f1_drop_pp": -4.0973,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=+30",
+      "top_1_accuracy": 0.965,
+      "macro_f1": 0.942599,
+      "top_1_drop_pp": -0.35,
+      "macro_f1_drop_pp": -0.8077,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=+30",
+      "top_1_accuracy": 0.481,
+      "macro_f1": 0.38364,
+      "top_1_drop_pp": -0.35,
+      "macro_f1_drop_pp": 0.6067,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=+60",
+      "top_1_accuracy": 0.9545,
+      "macro_f1": 0.929537,
+      "top_1_drop_pp": -1.4,
+      "macro_f1_drop_pp": -2.1139,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "brightness",
+      "severity": "delta=+60",
+      "top_1_accuracy": 0.476,
+      "macro_f1": 0.35937,
+      "top_1_drop_pp": -0.85,
+      "macro_f1_drop_pp": -1.8203,
+      "implementation_note": "Additive shift clipped to [0,255]"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=-20",
+      "top_1_accuracy": 0.9255,
+      "macro_f1": 0.892436,
+      "top_1_drop_pp": -4.3,
+      "macro_f1_drop_pp": -5.824,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=-20",
+      "top_1_accuracy": 0.464,
+      "macro_f1": 0.353014,
+      "top_1_drop_pp": -2.05,
+      "macro_f1_drop_pp": -2.4559,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=-10",
+      "top_1_accuracy": 0.964,
+      "macro_f1": 0.943138,
+      "top_1_drop_pp": -0.45,
+      "macro_f1_drop_pp": -0.7538,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=-10",
+      "top_1_accuracy": 0.5185,
+      "macro_f1": 0.402659,
+      "top_1_drop_pp": 3.4,
+      "macro_f1_drop_pp": 2.5086,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=+10",
+      "top_1_accuracy": 0.97,
+      "macro_f1": 0.951017,
+      "top_1_drop_pp": 0.15,
+      "macro_f1_drop_pp": 0.0341,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=+10",
+      "top_1_accuracy": 0.485,
+      "macro_f1": 0.366947,
+      "top_1_drop_pp": 0.05,
+      "macro_f1_drop_pp": -1.0626,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    },
+    {
+      "model": "custom_cnn",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=+20",
+      "top_1_accuracy": 0.94,
+      "macro_f1": 0.897095,
+      "top_1_drop_pp": -2.85,
+      "macro_f1_drop_pp": -5.3581,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    },
+    {
+      "model": "mobilenetv2",
+      "split": "official_gtsrb_test_set",
+      "corruption": "rotation",
+      "severity": "deg=+20",
+      "top_1_accuracy": 0.4495,
+      "macro_f1": 0.339913,
+      "top_1_drop_pp": -3.5,
+      "macro_f1_drop_pp": -3.766,
+      "implementation_note": "cv2.warpAffine INTER_LINEAR BORDER_REPLICATE"
+    }
+  ],
+  "limitations": "Synthetic corruptions approximate selected imaging conditions and do not prove robustness to all cameras, weather, or domain shifts."
+}

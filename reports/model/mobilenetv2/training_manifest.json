@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-23T09:05:05.750257+00:00",
+  "seed": 42,
+  "model_path": "D:\\Signavision\\models\\saved\\traffic_sign_mobilenetv2.keras",
+  "checkpoint_path": "D:\\Signavision\\models\\checkpoints\\mobilenetv2_best.keras",
+  "config": {
+    "architecture": "MobileNetV2",
+    "input_shape": [
+      64,
+      64,
+      3
+    ],
+    "num_classes": 43,
+    "weights": "imagenet",
+    "fine_tune_mode": "frozen",
+    "fine_tune_at": null,
+    "learning_rate": 0.001,
+    "dropout_rate": 0.3,
+    "alpha": 1.0,
+    "input_contract": "rgb_float32_0_to_1",
+    "model_specific_normalization": "rescaling_2x_minus_1_to_neg1_pos1"
+  },
+  "epochs_completed": 5,
+  "best_val_accuracy": 0.45038166642189026,
+  "best_val_loss": 2.1629533767700195
+}
